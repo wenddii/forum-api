@@ -4,8 +4,7 @@ import os
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 # SECURITY
-SECRET_KEY = os.environ("SECRET_KEY", "django--dev-key")
-
+SECRET_KEY = os.environ.get("SECRET_KEY", "django-insecure-dev-key")
 DEBUG = False
 
 ALLOWED_HOSTS = ["*"]  # replace later with your render domain
