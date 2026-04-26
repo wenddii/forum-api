@@ -4,7 +4,7 @@ import os
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 # SECURITY
-SECRET_KEY = os.environ("SECRET_KEY")
+SECRET_KEY = os.environ("-700@=f5jl2*if!8!@#hmoa#7^^*4#@nv0*kb(*=vjm#wct6rd")
 
 DEBUG = False
 
